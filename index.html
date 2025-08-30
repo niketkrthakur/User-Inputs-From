@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Self-Assessment Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Bar -->
+    <header class="header-bar">
+        <div class="logo-title">
+            <img src="https://i.ibb.co/7dv7vhQ7/IMG-20250830-115242-994.png" alt="Logo" class="logo">
+            <!-- <h1>NKT University</h1> -->
+        </div>
+    </header>
+
+    <div class="container">
+        <form>
+            <div class="form-header">
+                <h2><strong>Self-Assessment Form</strong></h2>
+                <p>Please fill out this form carefully. Your responses will remain confidential.</p>
+            </div>
+
+            <!-- Personal Information -->
+            <h3>Personal Information</h3>
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 9876543210" pattern="[+0-9\s]{10,15}" required>
+            </div>
+
+            <div class="form-group">
+                <label for="linkedin">LinkedIn Profile (optional)</label>
+                <input type="url" id="linkedin" name="linkedin" placeholder="https://linkedin.com/in/yourprofile">
+            </div>
+
+            <div class="form-group">
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age" min="18" max="70" required>
+            </div>
+
+            <!-- Academic/Professional Info -->
+            <h3>Academic/Professional Information</h3>
+            <div class="form-group">
+                <label for="role">Current Status</label>
+                <select id="role" name="role" required>
+                    <option value="" disabled selected>Select your current role</option>
+                    <option value="Student">Student</option>
+                    <option value="Research Scholar">Research Scholar</option>
+                    <option value="Faculty">Faculty Member</option>
+                    <option value="Working Professional">Working Professional</option>
+                    <option value="Entrepreneur">Entrepreneur</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="field">Field of Study/Work</label>
+                <input type="text" id="field" name="field" placeholder="e.g. Computer Science, Business Management" required>
+            </div>
+
+            <!-- Self Development -->
+            <h3>Self-Development</h3>
+            <div class="form-group">
+                <label>How often do you engage in professional/self-development activities?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="development" value="Weekly" required> Weekly</label>
+                    <label><input type="radio" name="development" value="Monthly"> Monthly</label>
+                    <label><input type="radio" name="development" value="Occasionally"> Occasionally</label>
+                    <label><input type="radio" name="development" value="Rarely"> Rarely</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="skills">Which skills are you most interested in improving?</label>
+                <select id="skills" name="skills" required>
+                    <option value="" disabled selected>Select an option</option>
+                    <option value="Technical">Technical Skills</option>
+                    <option value="Communication">Communication & Public Speaking</option>
+                    <option value="Leadership">Leadership & Management</option>
+                    <option value="Research">Research & Academic Writing</option>
+                    <option value="Problem Solving">Problem-Solving & Critical Thinking</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <!-- Feedback -->
+            <h3>Feedback</h3>
+            <div class="form-group">
+                <label for="comments">Additional Comments</label>
+                <textarea id="comments" name="comments" rows="5" placeholder="Your feedback..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <button type="submit" class="submit-btn">Submit</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

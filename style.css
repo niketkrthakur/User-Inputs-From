@@ -1,0 +1,173 @@
+.header-bar {
+    color: #fff;
+    text-align: center;
+    padding: 12px 20px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+body {
+    background-image: linear-gradient( 115deg, rgba(58, 58, 158, 0.8), rgba(136, 136, 206, 0.7) ), url(https://png.pngtree.com/thumb_back/fh260/background/20240325/pngtree-abstract-technology-chip-processor-background-circuit-board-and-html-code-3d-image_15677714.jpg);
+}
+
+.logo-title {
+    display: flex;
+    justify-content: center;   
+    align-items: center;       
+    gap: 15px;
+}
+
+.logo {
+    height: 110px;
+    width: 110px;
+    object-fit: contain;
+}
+
+.header-bar h1 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.container {
+    width: 60%;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* Form Header */
+.form-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.form-header h2 {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 44px;
+    font-weight: 600;
+}
+
+.form-header p {
+    font-size: 13px;
+    color: #555;
+}
+
+/* Section Titles */
+h3 {
+    font-size: 16px;
+    color: #34495e;
+    margin-top: 25px;
+    border-left: 4px solid midnightblue;
+    padding-left: 8px;
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: 0.2s ease-in-out;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 5px rgba(52,152,219,0.4);
+}
+
+/* Radio Buttons */
+.radio-group {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.radio-group label {
+    font-weight: normal;
+    color: #444;
+}
+
+/* Submit Button */
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: midnightblue;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.submit-btn:hover {
+    background: #2980b9;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .container {
+        width: 80%;
+        padding: 25px 30px;
+    }
+    .header-bar h1 {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    .header-bar {
+        text-align: center;
+    }
+
+    .logo-title {
+        justify-content: center;
+    }
+
+    .header-bar h1 {
+        font-size: 16px;
+    }
+
+    h3 {
+        font-size: 15px;
+    }
+
+    input, select, textarea {
+        font-size: 13px;
+        padding: 8px 10px;
+    }
+
+    .radio-group {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .submit-btn {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
